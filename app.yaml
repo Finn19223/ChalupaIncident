@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: ChalupaIncident
+owner: finn19223
+package: .
